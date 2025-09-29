@@ -1,0 +1,171 @@
+<corpus>
+<doc id="1" error_type="Math" num_steps="6">
+<text>Gina chooses what she and her sister will watch on Netflix three times as often as her sister does. If her sister watches a total of 24 shows on Netflix per week, and each show is 50 minutes long, how many minutes of Netflix does Gina get to choose?</text>
+</doc>
+<doc id="2" error_type="Math" num_steps="5">
+<text>Laura’s House is a 20-mile round trip from her school. The supermarket is 10 miles farther away from the school. If Laura drives to school every morning and two afternoons a week drives to the supermarket. How many miles does Laura driver per week?</text>
+</doc>
+<doc id="3" error_type="Math" num_steps="5">
+<text>James invests $2000 a week into his bank account.  He had $250,000 in his account when the year started.  At the end of the year, he gets a windfall that is worth 50% more than what he has in his bank account.   How much money does he have?</text>
+</doc>
+<doc id="4" error_type="Math" num_steps="7">
+<text>James is sitting outside, counting how many people go past him in vehicles. He has counted 52 vehicles so far today. He saw 12 trucks, a couple of buses, twice as many taxis, some motorbikes, and 30 cars. If the trucks held 2 people each, the buses held 15 people each, the taxis held 2 people each, the motorbikes held 1 person each, and the cars held 3 people each, how many passengers has James seen today?</text>
+</doc>
+<doc id="5" error_type="Math" num_steps="3">
+<text>Jonah decided to set up an aquarium. He started with 14 small fish. He added 2 more, but they ate 6 of his original fish before he could remove them and take them back to the store. He exchanged them for 3 new fish. How many fish does Jonah have now?</text>
+</doc>
+<doc id="6" error_type="Commonsense " num_steps="0">
+<text>If I am a person, I have a unique ability to do what?
+
+Options:
+A. cross street
+B. stand upright
+C. speak spanish
+D. speak chinese
+E. further education
+Correct answer:</text>
+</doc>
+<doc id="7" error_type="Commonsense " num_steps="0">
+<text>Where are leaves best left?
+
+Options:
+A. ground
+B. street
+C. trees
+D. roof
+E. in the garbage
+Correct answer:</text>
+</doc>
+<doc id="8" error_type="Commonsense " num_steps="0">
+<text>When people have guests over, what do they often do for their guests?
+
+Options:
+A. talk to each other
+B. learn from each other
+C. demand justice
+D. cook food
+E. share food
+Correct answer:</text>
+</doc>
+<doc id="9" error_type="Commonsense " num_steps="0">
+<text>What could have a knob but not a display?
+
+Options:
+A. television
+B. control panel
+C. opening doors
+D. hardware store
+E. hardware
+Correct answer:</text>
+</doc>
+<doc id="10" error_type="Commonsense " num_steps="0">
+<text>What is the goal of a poor person having food?
+
+Options:
+A. digesting
+B. being full
+C. will not starve
+D. survive
+E. getting fat
+Correct answer:</text>
+</doc>
+<doc id="11" error_type="Commonsense " num_steps="0">
+<text>If you tried really hard to go to sleep sooner than normal, you would probably be trying to also what?
+
+Options:
+A. dancing
+B. close eyes
+C. rest up
+D. dream
+E. get up early
+Correct answer:</text>
+</doc>
+<doc id="12" error_type="Commonsense " num_steps="0">
+<text>She was found guilty of neglect, the judge taking away the child was a serious what?
+
+Options:
+A. notice
+B. taking care
+C. good
+D. regard
+E. consideration
+Correct answer:</text>
+</doc>
+<doc id="13" error_type="Commonsense " num_steps="0">
+<text>The graveyard was important to build, where should it be built?
+
+Options:
+A. arlington
+B. church property
+C. out back
+D. every town
+E. cemetery
+Correct answer:</text>
+</doc>
+<doc id="14" error_type="Commonsense " num_steps="0">
+<text>What would a person do if they saw a bully make a person cry but they wanted no trouble?
+
+Options:
+A. courageous
+B. step up
+C. keep walking
+D. cross street
+E. do nothing
+Correct answer:</text>
+</doc>
+<doc id="15" error_type="Commonsense " num_steps="0">
+<text>While she did cry at her mother's death bed, what did her mother reassure her to do to fight her issues?
+
+Options:
+A. smile
+B. be happy
+C. laughing
+D. falling down
+E. talk
+Correct answer:</text>
+</doc>
+<doc id="16" error_type="Commonsense " num_steps="0">
+<text>If I want the very best japanese restaurant, I might look in a place with a japanese district, what sort of area is likely to have such a place?
+
+Options:
+A. large town
+B. big city
+C. major city
+D. downtown
+E. larger city
+Correct answer:</text>
+</doc>
+<doc id="17" error_type="Commonsense " num_steps="0">
+<text>What happens when we fail at something we attempt?
+
+Options:
+A. leave
+B. give up
+C. trying
+D. we get shunned
+E. fail
+Correct answer:</text>
+</doc>
+<doc id="18" error_type="ARC" num_steps="0">
+<text>Volcanic eruptions early in Earth's history are believed to be responsible for a large proportion of the matter now found in which Earth structure?
+
+Options:
+A. mantle
+B. asthenosphere
+C. hydrosphere
+D. ozone layer
+
+Correct answer:</text>
+</doc>
+<doc id="19" error_type="ARC" num_steps="0">
+<text>When placed at equal distances apart, the greatest gravitational attraction will be between two
+
+Options:
+A. skateboards.
+B. refrigerators.
+C. bowling balls.
+D. school buses.
+
+Correct answer:</text>
+</doc>
+</corpus>

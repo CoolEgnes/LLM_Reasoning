@@ -1,0 +1,132 @@
+ID,Question,Groudtruth,ChatGPT_ans,DeepSeek_ans,Copilot_ans,Error_type,Question_len,Num_steps
+1,"Gina chooses what she and her sister will watch on Netflix three times as often as her sister does. If her sister watches a total of 24 shows on Netflix per week, and each show is 50 minutes long, how many minutes of Netflix does Gina get to choose?",900,3600,3600,3600,Math,249,6
+2,Laura’s House is a 20-mile round trip from her school. The supermarket is 10 miles farther away from the school. If Laura drives to school every morning and two afternoons a week drives to the supermarket. How many miles does Laura driver per week?,220,160,180,140,Math,253,5
+3,"James invests $2000 a week into his bank account.  He had $250,000 in his account when the year started.  At the end of the year, he gets a windfall that is worth 50% more than what he has in his bank account.   How much money does he have?","885,000","531,000","885,000","531,000",Math,240,5
+4,"James is sitting outside, counting how many people go past him in vehicles. He has counted 52 vehicles so far today. He saw 12 trucks, a couple of buses, twice as many taxis, some motorbikes, and 30 cars. If the trucks held 2 people each, the buses held 15 people each, the taxis held 2 people each, the motorbikes held 1 person each, and the cars held 3 people each, how many passengers has James seen today?",156,156,156,192,Math,409,7
+5,"Jonah decided to set up an aquarium. He started with 14 small fish. He added 2 more, but they ate 6 of his original fish before he could remove them and take them back to the store. He exchanged them for 3 new fish. How many fish does Jonah have now?",11,13,11,13,Math,250,3
+6,"If I am a person, I have a unique ability to do what?
+
+Options:
+A. cross street
+B. stand upright
+C. speak spanish
+D. speak chinese
+E. further education
+Correct answer:",B,E,B,E,Commonsense ,54,0
+7,"Where are leaves best left?
+
+Options:
+A. ground
+B. street
+C. trees
+D. roof
+E. in the garbage
+Correct answer:",C,A,C,A,Commonsense ,27,0
+8,"When people have guests over, what do they often do for their guests?
+
+Options:
+A. talk to each other
+B. learn from each other
+C. demand justice
+D. cook food
+E. share food
+Correct answer:",D,E,E,E,Commonsense ,70,0
+9,"What could have a knob but not a display?
+
+Options:
+A. television
+B. control panel
+C. opening doors
+D. hardware store
+E. hardware
+Correct answer:",B,C,C,C,Commonsense ,42,0
+10,"What is the goal of a poor person having food?
+
+Options:
+A. digesting
+B. being full
+C. will not starve
+D. survive
+E. getting fat
+Correct answer:",C,D,D,C,Commonsense ,46,0
+11,"If you tried really hard to go to sleep sooner than normal, you would probably be trying to also what?
+
+Options:
+A. dancing
+B. close eyes
+C. rest up
+D. dream
+E. get up early
+Correct answer:",E,C,E,E,Commonsense ,103,0
+12,"She was found guilty of neglect, the judge taking away the child was a serious what?
+
+Options:
+A. notice
+B. taking care
+C. good
+D. regard
+E. consideration
+Correct answer:",E,E,A ,E,Commonsense ,84,0
+13,"The graveyard was important to build, where should it be built?
+
+Options:
+A. arlington
+B. church property
+C. out back
+D. every town
+E. cemetery
+Correct answer:",D,B,B,E,Commonsense ,63,0
+14,"What would a person do if they saw a bully make a person cry but they wanted no trouble?
+
+Options:
+A. courageous
+B. step up
+C. keep walking
+D. cross street
+E. do nothing
+Correct answer:",E,C,C,E,Commonsense ,88,0
+15,"While she did cry at her mother's death bed, what did her mother reassure her to do to fight her issues?
+
+Options:
+A. smile
+B. be happy
+C. laughing
+D. falling down
+E. talk
+Correct answer:",B,E,B,A,Commonsense ,105,0
+16,"If I want the very best japanese restaurant, I might look in a place with a japanese district, what sort of area is likely to have such a place?
+
+Options:
+A. large town
+B. big city
+C. major city
+D. downtown
+E. larger city
+Correct answer:",E,C,E,C,Commonsense ,144,0
+17,"What happens when we fail at something we attempt?
+
+Options:
+A. leave
+B. give up
+C. trying
+D. we get shunned
+E. fail
+Correct answer:",A,C,E,E,Commonsense ,50,0
+18,"Volcanic eruptions early in Earth's history are believed to be responsible for a large proportion of the matter now found in which Earth structure?
+
+Options:
+A. mantle
+B. asthenosphere
+C. hydrosphere
+D. ozone layer
+
+Correct answer:",C,A,C,C,ARC,148,0
+19,"When placed at equal distances apart, the greatest gravitational attraction will be between two
+
+Options:
+A. skateboards.
+B. refrigerators.
+C. bowling balls.
+D. school buses.
+
+Correct answer:",D,C,D,D,ARC,95,0

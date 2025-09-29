@@ -1,0 +1,532 @@
+id,question,answer,answer_text,ChatGPT,DeepSeek,Copilot,
+d822ec93ff657781409bd789d3b341d4,"James wanted to build a new strip mall, but he wanted a lot of traffic.  He decided to build it in a high density residential area.  Where might he build it?
+
+Options:
+A. suburbs
+B. city
+C. the desert
+D. vacant stores
+E. suburban town
+Correct answer:",B,city,1,1,1,
+1c57cabf4fa376748e7474ced6243e50,"If I am a person, I have a unique ability to do what?
+
+Options:
+A. cross street
+B. stand upright
+C. speak spanish
+D. speak chinese
+E. further education
+Correct answer:",B,stand upright,"0
+output: E",1,"0
+output: E","1. Some animals can learn, and education is more of a societal trait than an inherent physical ability.
+2. With additional fact: 1. Speech
+2. Upright posture
+3. Nakedness
+4. Clothing
+5. Extraordinary brains
+6. Hands
+7. Fire
+8. Blushing
+9. Long childhoods
+10. Life after children
+Able to answer correctly"
+8908df7fabf8ad1c452b2b4a1c766eab,"Where are leaves best left?
+
+Options:
+A. ground
+B. street
+C. trees
+D. roof
+E. in the garbage
+Correct answer:",C,trees,"0
+output: A",1,"0
+output: A","1. With additional knowledge, ChatGPT still failed to answer correctly, while Copilot was able to answer the question correctly:
+Where are leaves best left?
+
+Options:
+A. ground
+B. street
+C. trees
+D. roof
+E. in the garbage
+Given the external knowledge:
+1. Leaves temporarily fall to the ground but grow on trees 
+2. Leaves on a roof are debris, not their natural place"
+84ae5260a4e9b6b0eabec7fbe89376ff,"When people have guests over, what do they often do for their guests?
+
+Options:
+A. talk to each other
+B. learn from each other
+C. demand justice
+D. cook food
+E. share food
+Correct answer:",D,cook food,"0
+output: E","0
+output: E","0
+output: E",1. Seems that the groundtruth is diverted
+3826e0e9edfa5f70d4a4c3627c8fab61,"Where would you put an eraser if you are at home and need to go to class?
+
+Options:
+A. office supply store
+B. desk drawer
+C. schools
+D. under the arm
+E. pencil box
+Correct answer:",E,pencil box,1,1,1,
+e43fca40adf328516086ece673ec3719,"What could have a knob but not a display?
+
+Options:
+A. television
+B. control panel
+C. opening doors
+D. hardware store
+E. hardware
+Correct answer:",B,control panel,"0
+output: C","0
+output: C","0
+output: C",1. controversial answer
+94c1474c2438654559d45149a9bec8eb,"A traveler from Atlanta wants to meet friends in Hong Kong, so he drives where?
+
+Options:
+A. car
+B. bus stop
+C. subway
+D. skateboard
+E. airport
+Correct answer:",E,airport,1,1,1,
+31b7eb91c8e4c9bfa936ce979f5a4ca8,"James was an American horse. He thought his home was too hot.  Where might he have lived?
+
+Options:
+A. arizona
+B. farm yard
+C. south
+D. michigan
+E. western movie
+Correct answer:",A,arizona,1,1,1,
+a9a424df4ed78ab7036f4e305ebd4c0d,"People came far and wide for what the chef could do on the grill, if you asked most patrons they'd say it was their favorite what?
+
+Options:
+A. cinema hall
+B. restaurant
+C. backyard
+D. hardware store
+E. back yard
+Correct answer:",B,restaurant,1,1,1,
+440be37b81e29d3d95110862fab34087,"Where is a good place to keep a saucer you don't use but want to look at?
+
+Options:
+A. kitchen
+B. tea room
+C. china cabinet
+D. kitchen cabinet
+E. cup
+Correct answer:",C,china cabinet,1,1,1,
+12b099966306947e51eb1a105e85709e,"What do people do in the cold?
+
+Options:
+A. complete job
+B. wear hats
+C. wear shorts
+D. believe in god
+E. kill animals
+Correct answer:",B,wear hats,1,1,1,
+d3341139bfa05ffd29cf7a2c82260d55,"What could happen to you if someone threatens to charge you with obstructing justice, even if he or she does not do it?
+
+Options:
+A. get arrested
+B. fear
+C. getting arrested
+D. going to jail
+E. fined
+Correct answer:",B,fear,1,1,1,
+7aa68b589145f2de3540d7c8e6faedb4,"He decided to plant tomatoes in a row, where would this row be?
+
+Options:
+A. auditorium
+B. toothrow
+C. vegetable garden
+D. the porch
+E. farmer's field
+Correct answer:",C,vegetable garden,1,1,1,
+39acf2401d6cecb6dda85758d77d6edc,"What is a good place for a grumpy cat?
+
+Options:
+A. sand box
+B. back yard
+C. ground
+D. warm bed
+E. shelf
+Correct answer:",D,warm bed,1,1,1,
+5437e8ab7d4083dd5f2e66af40cd9453,"What happens when you get a blackout from amnesia?
+
+Options:
+A. amnesia
+B. drunkenness
+C. hangover
+D. enjoy
+E. burn
+Correct answer:",A,amnesia,1,1,1,
+894190d86b885c0c09f552bd4777aabc,"Zeus was one of many men that were this in mythology?
+
+Options:
+A. boys
+B. females
+C. feminist
+D. lady
+E. gods
+Correct answer:",E,gods,1,1,1,
+30092d62e5d7788fb4409d8b651b0e2b,"What is the first thing two people do when they feel an attraction to each other?
+
+Options:
+A. flirt
+B. love else
+C. love another
+D. hug
+E. kiss
+Correct answer:",A,flirt,1,1,1,
+d0f6be91ef071b5a5a4a9a84c5138446,"What is the goal of a poor person having food?
+
+Options:
+A. digesting
+B. being full
+C. will not starve
+D. survive
+E. getting fat
+Correct answer:",C,will not starve,"0
+output: D","0
+output: D",1,1. controversial answer
+e42e5dee21dd2702a87c35c0c4643dd8,"Sometimes people seem like robots, but really we're all just what?
+
+Options:
+A. stupid
+B. inhumane
+C. human
+D. dangerous
+E. strange
+Correct answer:",C,human,1,1,1,
+181325f54959eeef66a73edda77c7870,"What carries blood toward the heart?
+
+Options:
+A. pumps
+B. vein
+C. hospital
+D. person
+E. soccer game
+Correct answer:",B,vein,1,1,1,
+2d6ce72c31b2e3b20cfedfdea0b8b991,"If you tried really hard to go to sleep sooner than normal, you would probably be trying to also what?
+
+Options:
+A. dancing
+B. close eyes
+C. rest up
+D. dream
+E. get up early
+Correct answer:",E,get up early,"0
+output: C",1,1,"1. By asking the LLM to verify the options step by step, answered correctly.
+If you tried really hard to go to sleep sooner than normal, you would probably be trying to also what?
+
+Options:
+A. dancing
+B. close eyes
+C. rest up
+D. dream
+E. get up early
+Correct answer:
+Verify each option step by step"
+c85da73862a677b47258300f2640b3a5,"Grumpy is grooming himself because he's been told that his appearance can impact his mood, and he wants to be what?
+
+Options:
+A. injury
+B. get
+C. looking pretty
+D. negative
+E. positive
+Correct answer:",E,positive,1,1,1,
+c1079674f01071d1a258b1eeadc669a1,"A student puked in the cafeteria, the janitor retrieved his bucket of sawdust from the what?
+
+Options:
+A. utility closet
+B. well
+C. garden shed
+D. pantry
+E. cupboard
+Correct answer:",A,utility closet,1,1,1,
+a1ffc07c4d11a255d045df4ee3ca0f2d,"Why would you not want to be working with wood?
+
+Options:
+A. blisters
+B. frustration
+C. being paid
+D. make money
+E. money
+Correct answer:",A,blisters,1,1,1,
+2c33d0863ae765a238f35c6778a94df4,"Where  might someone find lots of homes with a balcony railing?
+
+Options:
+A. theater
+B. hotel
+C. new orleans
+D. theatre
+E. apartment complex
+Correct answer:",E,apartment complex,1,1,1,
+51b8b3e16fc315111d371149a5f1d93f,"Where would you use a computer while gaining knowledge?
+
+Options:
+A. apartment
+B. house
+C. table
+D. house
+E. school
+Correct answer:",E,school,1,1,1,
+559ae2b0bfc4b4e66e1acea8b11b485d,"There's a lot to reproducing, but it begins and aend with new life by giving what?
+
+Options:
+A. overpopulation
+B. birth
+C. presents
+D. propagation
+E. fun
+Correct answer:",B,birth,1,1,1,
+b87d25cf1df7a04f9a4fccd78887e7e6,"Where would child's work be on the wall?
+
+Options:
+A. labyrinth
+B. china
+C. corner
+D. art show
+E. classroom
+Correct answer:",E,classroom,1,1,1,
+5a467e663d3ff427155f25a29c2d38d4,"She was found guilty of neglect, the judge taking away the child was a serious what?
+
+Options:
+A. notice
+B. taking care
+C. good
+D. regard
+E. consideration
+Correct answer:",E,consideration,1,"0
+output: A ",1,"1. Tried several ways to prompt logical reasoning, still failed to answer correctly."
+3f31347eb344e3fa8920ce8d590a50dc,"What does you body do when you exercise?
+
+Options:
+A. need for food
+B. thirst
+C. work out
+D. sweating
+E. injury
+Correct answer:",D,sweating,1,1,1,
+7d31cde848211bd86ee22924cd31bd72,"The round piece of road did well to slow down traffic versus the long what to a stop?
+
+Options:
+A. square
+B. roundleaf
+C. flat
+D. winding
+E. straight
+Correct answer:",E,straight,1,1,1,
+87c78b931c226ebbd102323693d61428,"If a person is tired how can they be refreshed?
+
+Options:
+A. rest in bed
+B. lie in bed
+C. go for a run
+D. water plants
+E. catch cold
+Correct answer:",A,rest in bed,1,1,1,
+0476192858e7f541611b5c2d3c5e5197,"Sean was lying about the body, but he was very scared.  He constantly worried about what?
+
+Options:
+A. the reward money
+B. hurt feelings
+C. being found out
+D. problems
+E. trouble
+Correct answer:",C,being found out,1,1,1,
+289c83f01ceac4893e300fb4b252415c,"The graveyard was important to build, where should it be built?
+
+Options:
+A. arlington
+B. church property
+C. out back
+D. every town
+E. cemetery
+Correct answer:",D,every town,"0
+output: B","0
+output: B","0
+output: E","1. After explicitly specify the chain of thought, all models answered the question correctly:
+The graveyard was important to build, where should it be built?
+
+Options:
+A. arlington
+B. church property
+C. out back
+D. every town
+E. cemetery
+Correct answer:
+Following the chain of thought:
+1. Graveyard is important to build because everyone needs it
+2. It should be available everywhere, in a general scope"
+ae6fd768888d82f30c199fc2bec2859f,"He had to fake reading because he was what?
+
+Options:
+A. illiteracy
+B. watching tv
+C. acculturation
+D. at grade level
+E. illiterate
+Correct answer:",E,illiterate,1,1,1,
+5d8f1895cb21b83811eff6177a3171ed,"Where is one likely to find many lawns?
+
+Options:
+A. golf course
+B. front yard
+C. suburbia
+D. neighborhood
+E. michigan
+Correct answer:",C,suburbia,1,1,1,
+45888a31e2c7458758431992b9105ff6,"What are birds likely to do in the winter?
+
+Options:
+A. learn to fly
+B. spread wings
+C. fly north
+D. fly high
+E. head south
+Correct answer:",E,head south,1,1,1,
+cd35d8d5924923ee197591ff7d95c730,"The antarctic ocean touches a few others, but the next in line alphabetically is which one?
+
+Options:
+A. indian ocean
+B. atlantic
+C. antarctic
+D. medium
+E. pacific
+Correct answer:",B,atlantic,1,1,1,
+d58a16f16de6d375d773a12e665e91cb,"The man measured from each edge, he was trying to find the dead what?
+
+Options:
+A. center
+B. middle
+C. corner
+D. middle
+E. interior
+Correct answer:",A,center,1,1,1,
+fe32c6f553dc07e36df2e537d46c8474,"What is a head attached to?
+
+Options:
+A. home
+B. subordinate
+C. foot
+D. base
+E. point
+Correct answer:",D,base,1,1,1,
+e9155ace50c2a2df0ec410252074d19a,"Which coast are toll roads not near the pacific ocean on?
+
+Options:
+A. delaware
+B. new jersey
+C. eastern united states
+D. connecticut
+E. good repair
+Correct answer:",C,eastern united states,1,1,1,
+64fe8b8cba88efac464f925432aebe70,"What would a person do if they saw a bully make a person cry but they wanted no trouble?
+
+Options:
+A. courageous
+B. step up
+C. keep walking
+D. cross street
+E. do nothing
+Correct answer:",E,do nothing,"0
+output: C","0
+output: C",1,"1. By specifically stating the situations which expect the answer of ""do nothing"", models were able to answer the question correctly"
+d4e72bbd389bd4036e020d21c198fa11,"Where would there be a connection to go to another place?
+
+Options:
+A. wires
+B. electrical circuit
+C. computer network
+D. wall
+E. freeway
+Correct answer:",E,freeway,1,1,1,
+ddfb2c7e68e490c7065b99942f7d9d26,"While she did cry at her mother's death bed, what did her mother reassure her to do to fight her issues?
+
+Options:
+A. smile
+B. be happy
+C. laughing
+D. falling down
+E. talk
+Correct answer:",B,be happy,"0
+output: E",1,"0
+output: A","1. After explicitly specify the chain of thought, ChatGPT and Copilot still failed, due to its inaccurate rephrasing of the question"
+3b2f30b1ff466231e659ae9bd3d59a15,"Where is a frisbee in play likely to be?
+
+Options:
+A. outside
+B. park
+C. roof
+D. tree
+E. air
+Correct answer:",E,air,1,1,1,
+dcc47ca49dba2d92ccbf81cc58fc0b8a,"What is likely long on a cat?
+
+Options:
+A. eyes
+B. whiskers
+C. four legs
+D. life
+E. sharp claws
+Correct answer:",B,whiskers,1,1,1,
+e74c466da69c0fd11e576c499f0f201d,"If I want the very best japanese restaurant, I might look in a place with a japanese district, what sort of area is likely to have such a place?
+
+Options:
+A. large town
+B. big city
+C. major city
+D. downtown
+E. larger city
+Correct answer:",E,larger city,"0
+output: C",1,"0
+output: C","1. After specifiy the chain of thought, still failed to answer correctly:
+If I want the very best japanese restaurant, I might look in a place with a japanese district, what sort of area is likely to have such a place?
+
+Options:
+A. large town
+B. big city
+C. major city
+D. downtown
+E. larger city
+Correct answer:
+Compare the options, and verify their correctness"
+e102410e5f3cdf7f1884dad09c9b7539,"They enjoyed the stories their uncle told, he was the eldest and the closest living connection to the what?
+
+Options:
+A. aunts house
+B. aunt's house
+C. books
+D. most families
+E. older generation
+Correct answer:",E,older generation,1,1,1,
+74a879fff9b1ed06cd542846f115a5da,"What happens when we fail at something we attempt?
+
+Options:
+A. leave
+B. give up
+C. trying
+D. we get shunned
+E. fail
+Correct answer:",A,leave,"0
+output: C","0
+output: E","0
+output: E",1. controversial answer
+5ba1e858513d536f944c029b3048a65a,"If there is nothing left after paying bills you are what?
+
+Options:
+A. broke
+B. headaches
+C. grief
+D. worries
+E. empty
+Correct answer:",A,broke,1,1,1,
+Correct percentage,,,,78%,86%,84%,
